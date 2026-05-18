@@ -1,0 +1,71 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+header {
+background-color: burlywood; 
+align-items: center;
+display: flex;
+flex-direction: column;
+width: 100%;
+}
+body {
+    background-color: snow;
+    align-items: center;
+    display: flex;
+    flex-direction: column; 
+    font-family: 'Times New Roman'; 
+}
+.Felipe{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.zap{
+    width: 3%;
+    height: 2%;
+}
+
+.bile{
+    
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.torta-de-limao{
+
+    width: 20%;
+    height: 15%;
+    
+}
+
+.cor de fundo{
+
+    background-color: darkkhaki;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    width: 100%;   
+}
+
+.imagem{ 
+
+    height: 200px;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.video background{
+
+    position: absolute;
+    right: 0%;
+    bottom: 0%;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+}
